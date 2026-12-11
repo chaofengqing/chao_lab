@@ -4,8 +4,8 @@ authors:
 - Qiang-Qiqi
 - Shi-Yichang
 author_notes:
-- "Supervised student"
-- "Supervised student"
+- "supervised MA student"
+- "supervised PhD student"
 date: "2025-11-21T00:00:00Z"
 doi: ""
 

@@ -3,14 +3,14 @@ title: "Web Appendix for Reassessing the Boundaries of Child Labor: Trends Acros
 authors:
 - admin
 - Estelle Laurière
-- Weichu Zhao
-- Yichang Shi
+- Zhao-Weichu
+- Shi-Yichang
 - Andrea Verhulst-Georgoulis
 author_notes:
 - "Correspondence"
 - ""
-- ""
-- ""
+- "supervised PhD student"
+- "supervised PhD student"
 - "Correspondence"
 date: "2026-11-28T00:00:00Z"
 doi: "10.6084/m9.figshare.35131159"

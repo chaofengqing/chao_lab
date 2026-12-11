@@ -3,14 +3,14 @@ title: "Reassessing the Boundaries of Child Labor: Trends Across World Regions, 
 authors:
 - admin
 - Estelle Laurière
-- Weichu Zhao
-- Yichang Shi
+- Zhao-Weichu
+- Shi-Yichang
 - Andrea Verhulst-Georgoulis
 author_notes:
 - "Correspondence"
 - ""
-- ""
-- ""
+- "supervised PhD student"
+- "supervised PhD student"
 - "Correspondence"
 date: "2026-12-01T00:00:00Z"
 doi: "10.48550/arXiv.2612.01384"
