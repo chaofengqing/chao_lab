@@ -5,7 +5,7 @@
 
 main:
   - name: About Me
-    url: /about
+    url: /#about
     weight: 10
     identifier: 'about_parent'
   - name: Bio
@@ -62,7 +62,7 @@ main:
     url: https://chao-lab.gitbook.io/docs
     weight: 36
   - name: Outreach
-    url: 'publication'
+    url: '#'
     weight: 37
     identifier: 'out_parent'
   - name: Talks
