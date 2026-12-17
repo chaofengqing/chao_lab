@@ -19,8 +19,8 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: 'A highly-customizable Hugo academic resume theme powered by Hugo Blox Builder.'
-    twitter: 'GetResearchDev'
+    description: 'Chao Lab at CUHK-Shenzhen: research on Bayesian modeling, statistical demography, and global health.'  # ← CHANGED
+    twitter: ''  # ← CHANGED (was 'GetResearchDev'; empty = omit twitter:site tag)
   analytics:
     google_analytics: 'G-CT6T5LKS42'
     baidu_tongji: ''
@@ -74,7 +74,7 @@ features:
   privacy_pack:
     enable: false
   repository:
-    url: 'https://github.com/<username>/<repository>'
+    url: 'https://github.com/chaofengqing/chao_lab'  # ← CHANGED (was 'https://github.com/<username>/<repository>')
     content_dir: content
     branch: main
   avatar:
