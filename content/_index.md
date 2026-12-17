@@ -16,7 +16,7 @@ sections:
         url: https://chaofengqing.github.io/chao_lab/files/cv_CHAOFENGQING.pdf
       cta_alt:
         label: Get in touch
-        url: https://chaofengqing.github.io/chao_lab/contact
+        url: contact
       text: |-
         **Welcome! Chao Lab is about everything related to Bayesian modeling, demography, and global health.**
 
