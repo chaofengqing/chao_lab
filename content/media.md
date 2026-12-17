@@ -1,17 +1,6 @@
-+++
-widget = "blank"  # See https://sourcethemes.com/academic/docs/page-builder/
-headless = false  # This file represents a page section.
-active = true  # Activate this widget? true/false
-weight = 41  # Order that this section will appear.
-
-title = "Media"
-subtitle = ""
-
-[design.spacing]
-# Customize the section spacing. Order is top, right, bottom, left.
-padding = ["20px", "0", "20px", "0"]
-
-+++
++---
++title: Media
++---
 
 _Media coverage are listed in alphabetical order of news outlets within each year._
 
