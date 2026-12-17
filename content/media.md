@@ -1,6 +1,6 @@
-+---
-+title: Media
-+---
+---
+title: Media
+---
 
 _Media coverage are listed in alphabetical order of news outlets within each year._
 
