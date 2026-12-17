@@ -36,7 +36,7 @@ image:
 
 links:
   - name: Slides
-    url: https://chaofengqing.github.io/chao_lab/publication/slides31/
+    url: publication/slides31/
   # - icon: twitter
   #   icon_pack: fab
   #   name: Follow
