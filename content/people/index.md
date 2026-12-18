@@ -9,6 +9,10 @@ sections:
     content:
       title: Meet the Team
       text: |-
+        <style>
+          #section-people .alert { display: inline-block; }
+        </style>
+
         {{% callout note %}}
         <span style="color: red;">I am hiring one postdoc. Check out the job ads <a href="https://www.cuhk.edu.cn/zh-hans/recruitment/17643" target="_blank" rel="noopener" style="text-decoration: none;">here <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span></a>.</span>
         {{% /callout %}}
