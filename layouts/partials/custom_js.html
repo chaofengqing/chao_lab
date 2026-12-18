@@ -6,36 +6,54 @@
 <!-- Altmetric badge embed (used by .altmetric-embed divs on publication pages) -->
 <script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
 
-<!-- Publication list: live count of the items matching the current filters -->
+<!-- Publication list: live count of the items matching the current filters.
+     Uses Isotope's filteredItems (updated synchronously) because Outlayer only
+     sets display:none after the 400 ms hide transition — counting the DOM's
+     display property right after a change gives wrong numbers. -->
 <script>
 (function () {
-  function update() {
-    var out = document.getElementById('pub-count');
-    var grid = document.getElementById('container-publications');
-    if (!out || !grid) return;
+  function optionLabel(select) {
+    if (!select || select.value === '*') return '';
+    return select.options[select.selectedIndex].textContent.trim();
+  }
 
+  function countVisible(grid) {
+    // Preferred: Isotope's own filtered item list (type + year + search combined).
+    if (window.jQuery) {
+      var iso = window.jQuery.data(grid, 'isotope');
+      if (iso && typeof iso.getFilteredItemElements === 'function') {
+        return iso.getFilteredItemElements().length;
+      }
+    }
+    // Fallback (Isotope not yet initialised): count non-hidden items.
     var items = grid.querySelectorAll('.isotope-item');
     var n = 0;
     for (var i = 0; i < items.length; i++) {
       if (items[i].style.display !== 'none') n++;
     }
+    return n;
+  }
 
-    var typeSelect = document.querySelector('.pubtype-select');
-    var yearSelect = document.querySelector('select.pub-filters[data-filter-group="year"]');
+  function update() {
+    var out = document.getElementById('pub-count');
+    var grid = document.getElementById('container-publications');
+    if (!out || !grid) return;
+
+    var n = countVisible(grid);
     var parts = [];
-    if (typeSelect && typeSelect.value !== '*') {
-      parts.push(typeSelect.options[typeSelect.selectedIndex].textContent.trim());
-    }
-    if (yearSelect && yearSelect.value !== '*') {
-      parts.push(yearSelect.options[yearSelect.selectedIndex].textContent.trim());
-    }
+    var t = optionLabel(document.querySelector('.pubtype-select'));
+    if (t) parts.push(t);
+    var y = optionLabel(document.querySelector('select.pub-filters[data-filter-group="year"]'));
+    if (y) parts.push(y);
 
     out.textContent = 'Total: ' + n + ' item' + (n === 1 ? '' : 's') +
       (parts.length ? ' (' + parts.join(', ') + ')' : '');
   }
 
   function bind() {
-    if (!document.getElementById('pub-count')) return;
+    var grid = document.getElementById('container-publications');
+    if (!grid) return;
+
     var selects = document.querySelectorAll('.pub-filters');
     for (var i = 0; i < selects.length; i++) {
       selects[i].addEventListener('change', function () { setTimeout(update, 0); });
@@ -44,7 +62,16 @@
     if (search) {
       search.addEventListener('keyup', function () { setTimeout(update, 150); });
     }
+
+    // Isotope emits arrangeComplete after filtering/layout — keeps the count in
+    // sync even when the filter was changed by the URL hash on page load.
+    if (window.jQuery) {
+      try { window.jQuery(grid).on('arrangeComplete', update); } catch (e) {}
+    }
+
     update();
+    setTimeout(update, 300);   // after filters/Isotope finish initialising
+    setTimeout(update, 800);   // after the first hide transition settles
   }
 
   if (document.readyState === 'loading') {
