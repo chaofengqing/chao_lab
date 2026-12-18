@@ -13,6 +13,7 @@ sections:
         filename: hero-lab.png
       cta:
         label: '**Download CV**'
+        icon: external-link-alt
         url: https://chaofengqing.github.io/chao_lab/files/cv_CHAOFENGQING.pdf
       cta_alt:
         label: Get in touch
