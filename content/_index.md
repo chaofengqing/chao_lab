@@ -24,13 +24,11 @@ sections:
         <span style="color: red;">I am hiring one postdoc. Check out the job ads [here](https://www.cuhk.edu.cn/zh-hans/recruitment/17643).</span>
         {{% /callout %}}
 
-        In this website, you can get to know my research and my lab.
+        On this website, you can get to know my research and my lab.
         
 
         <!--Custom spacing-->
         <div class="mb-3"></div>
-        <!--GitHub Button JS-->
-        <script async defer src="https://buttons.github.io/buttons.js"></script>
     design:
       background:
         image:
