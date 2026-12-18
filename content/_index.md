@@ -21,12 +21,12 @@ sections:
       text: |-
         **Welcome! Chao Lab is about everything related to Bayesian modeling, demography, and global health.**
 
+        On this website, you can get to know my research and my lab.
+        
         {{% callout note %}}
         <span style="color: red;">I am hiring one postdoc. Check out the job ads <a href="https://www.cuhk.edu.cn/zh-hans/recruitment/17643" target="_blank" rel="noopener" style="text-decoration: none;">here <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span></a>.</span>
         {{% /callout %}}
 
-        On this website, you can get to know my research and my lab.
-        
 
         <!--Custom spacing-->
         <div class="mb-3"></div>
