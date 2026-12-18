@@ -54,8 +54,8 @@ skills:
         description: ''
         percent: 90
         # icon: <i class="devicon-rstudio-plain"></i>
-        icon: registered
-        icon_pack: fas
+        icon: r-project
+        icon_pack: fab
       - name: Data Science
         description: ''
         percent: 100
