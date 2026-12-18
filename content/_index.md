@@ -23,8 +23,21 @@ sections:
 
         On this website, you can get to know my research and my lab.
         
+        <style>
+          #section-people .alert {
+            display: inline-block;
+            color: #dbe9f7;
+            background-color: rgba(25, 118, 210, 0.18);
+            border: 1px solid #1976d2;
+            border-left: 4px solid #ffc857;
+          }
+          #section-people .alert > div:first-child::before { color: #ffc857; }
+          #section-people .alert a { color: #ffc857; border-bottom: none; }
+          #section-people .alert a:hover { border-bottom: 1px solid #ffc857; }
+        </style>
+
         {{% callout note %}}
-        <span style="color: red;">I am hiring one postdoc. Check out the job ads <a href="https://www.cuhk.edu.cn/zh-hans/recruitment/17643" target="_blank" rel="noopener" style="text-decoration: none;">here <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span></a>.</span>
+        I am hiring one postdoc. Check out the job ads <a href="https://www.cuhk.edu.cn/zh-hans/recruitment/17643" target="_blank" rel="noopener">here <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span></a>.
         {{% /callout %}}
 
 
