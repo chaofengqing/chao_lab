@@ -1,36 +1,7 @@
+{{/* Custom JS, included at the end of <body> by the theme (partials/site_js.html).
+     Keep plain tags here — no <html>/<head> wrappers.
+     Google Analytics is injected by the theme from
+     config/_default/params.yaml -> marketing.analytics.google_analytics. */}}
 
-<html>
-
-</head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CT6T5LKS42"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-CT6T5LKS42');
-</script>
-<head>
-
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
-   integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A=="
-   crossorigin=""/>
-<!-- Make sure you put this AFTER Leaflet's CSS -->
- <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
-   integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA=="
-   crossorigin=""></script>
-
-<style>
-#mapid {
-    width: 600px;
-}
-</style>
-
-</head>
-
-
+<!-- Altmetric badge embed (used by .altmetric-embed divs on publication pages) -->
 <script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
-
-
-</html>
