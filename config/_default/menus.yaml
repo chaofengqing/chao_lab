@@ -74,6 +74,7 @@ main:
   - name: Contact
     url: 'contact'
     weight: 60
-  - name: Postdoc Openings
+  - name: '<span style="font-weight: 700; color: #ffc857;">Postdoc Openings</span>'
     url: https://www.cuhk.edu.cn/zh-hans/recruitment/17643
+    post: '<i class="fas fa-external-link-alt ml-1" style="color: #ffc857;" aria-hidden="true"></i>'
     weight: 70
