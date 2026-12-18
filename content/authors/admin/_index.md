@@ -52,7 +52,7 @@ skills:
     items:
       - name: R
         description: ''
-        percent: 90
+        percent: 100
         # icon: <i class="devicon-rstudio-plain"></i>
         icon: r-project
         icon_pack: fab
