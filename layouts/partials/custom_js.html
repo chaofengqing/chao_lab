@@ -5,3 +5,52 @@
 
 <!-- Altmetric badge embed (used by .altmetric-embed divs on publication pages) -->
 <script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+
+<!-- Publication list: live count of the items matching the current filters -->
+<script>
+(function () {
+  function update() {
+    var out = document.getElementById('pub-count');
+    var grid = document.getElementById('container-publications');
+    if (!out || !grid) return;
+
+    var items = grid.querySelectorAll('.isotope-item');
+    var n = 0;
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].style.display !== 'none') n++;
+    }
+
+    var typeSelect = document.querySelector('.pubtype-select');
+    var yearSelect = document.querySelector('select.pub-filters[data-filter-group="year"]');
+    var parts = [];
+    if (typeSelect && typeSelect.value !== '*') {
+      parts.push(typeSelect.options[typeSelect.selectedIndex].textContent.trim());
+    }
+    if (yearSelect && yearSelect.value !== '*') {
+      parts.push(yearSelect.options[yearSelect.selectedIndex].textContent.trim());
+    }
+
+    out.textContent = 'Total: ' + n + ' item' + (n === 1 ? '' : 's') +
+      (parts.length ? ' (' + parts.join(', ') + ')' : '');
+  }
+
+  function bind() {
+    if (!document.getElementById('pub-count')) return;
+    var selects = document.querySelectorAll('.pub-filters');
+    for (var i = 0; i < selects.length; i++) {
+      selects[i].addEventListener('change', function () { setTimeout(update, 0); });
+    }
+    var search = document.querySelector('.filter-search');
+    if (search) {
+      search.addEventListener('keyup', function () { setTimeout(update, 150); });
+    }
+    update();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bind);
+  } else {
+    bind();
+  }
+})();
+</script>

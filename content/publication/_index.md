@@ -14,3 +14,5 @@ banner:
   caption: ''
   image: ''
 ---
+
+<p id="pub-count" class="text-muted mb-3"></p>
