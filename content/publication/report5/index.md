@@ -8,7 +8,6 @@ date: "2020-07-01T00:00:00Z"
 doi: "10.6084/m9.figshare.12593651"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-06-27T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;

@@ -11,7 +11,6 @@ date: "2019-05-07T00:00:00Z"
 doi: "10.1073/pnas.1812593116"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-06-27T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;

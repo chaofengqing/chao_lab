@@ -18,7 +18,6 @@ date: "2026-07-29T00:00:00Z"
 doi: "10.1136/bmjgh-2025-021301"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-05-01T00:00:00Z"
 
 # Publication type: https://docs.citationstyles.org/en/stable/specification.html#appendix-iii-types
 publication_types: ["article-journal"]

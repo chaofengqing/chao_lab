@@ -12,7 +12,6 @@ date: "2014-09-01T00:00:00Z"
 doi: "10.1016/S2214-109X(14)70280-3"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-05-01T00:00:00Z"
 
 # Publication type.
 publication_types: ["article-journal"]

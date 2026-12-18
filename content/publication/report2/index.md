@@ -10,7 +10,6 @@ date: "2018-05-01T00:00:00Z"
 doi: "10.6084/m9.figshare.12442244"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-05-01T00:00:00Z"
 
 # Publication type.
 publication_types: ["report"]

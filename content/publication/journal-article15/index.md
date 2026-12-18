@@ -34,7 +34,6 @@ date: "2025-01-08T00:00:00Z"
 doi: "10.1007/s11113-024-09926-y"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-04-15T00:00:00Z"
 
 # Publication type: https://docs.citationstyles.org/en/stable/specification.html#appendix-iii-types
 publication_types: ["article-journal"]

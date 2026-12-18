@@ -9,7 +9,6 @@ date: "2019-06-01T00:00:00Z"
 doi: "10.3934/fods.2019008"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-06-27T00:00:00Z"
 
 # Publication type.
 publication_types: ["article-journal"]

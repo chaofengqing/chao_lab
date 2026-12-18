@@ -11,7 +11,6 @@ date: "2022-02-19T00:00:00Z"
 doi: "10.1186/s12889-022-12693-0"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-04-15T00:00:00Z"
 
 # Publication type.
 publication_types: ["article-journal"]

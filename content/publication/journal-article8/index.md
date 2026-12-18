@@ -11,7 +11,6 @@ date: "2020-08-20T00:00:00Z"
 doi: "10.1371/journal.pone.0236673"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-04-15T00:00:00Z"
 
 # Publication type.
 publication_types: ["article-journal"]

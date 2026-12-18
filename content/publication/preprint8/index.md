@@ -10,7 +10,6 @@ date: "2025-12-19T00:00:00Z"
 doi: "10.64898/2025.12.17.25342447"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-05-01T00:00:00Z"
 
 # Publication type: https://docs.citationstyles.org/en/stable/specification.html#appendix-iii-types
 publication_types: ["article"]

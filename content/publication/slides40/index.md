@@ -6,7 +6,6 @@ date: "2022-08-18T00:00:00Z"
 doi: "10.6084/m9.figshare.20508330"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-05-01T00:00:00Z"
 
 # Publication type: https://docs.citationstyles.org/en/stable/specification.html#appendix-iii-types
 publication_types: ["speech"]

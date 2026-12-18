@@ -10,7 +10,6 @@ date: "2026-02-25T00:00:00Z"
 doi: "10.3917/popsoc.641.0001"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-04-15T00:00:00Z"
 
 # Publication type: https://docs.citationstyles.org/en/stable/specification.html#appendix-iii-types
 publication_types: ["article-journal"]

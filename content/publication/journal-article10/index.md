@@ -12,7 +12,6 @@ date: "2021-08-02T00:00:00Z"
 doi: "10.1136/bmjgh-2021-005516"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-04-15T00:00:00Z"
 
 # Publication type.
 publication_types: ["article-journal"]

@@ -10,7 +10,6 @@ date: "2022-12-14T00:00:00Z"
 doi: "10.36922/ijps.v8i2.332"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2020-04-15T00:00:00Z"
 
 # Publication type.
 publication_types: ["article-journal"]

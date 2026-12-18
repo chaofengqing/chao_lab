@@ -8,7 +8,6 @@ date: "2020-06-03T00:00:00Z"
 doi: "10.1080/00324728.2020.1762912"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2019-06-27T00:00:00Z"
 
 # Publication type.
 publication_types: ["article-journal"]
