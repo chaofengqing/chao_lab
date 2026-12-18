@@ -21,12 +21,12 @@ sections:
       buttons:
         - name: All
           tag: '*'
-        - name: Birth-related
+        - name: Birth
           tag: Birth
-        - name: Death-related
-          tag: Death
-        - name: Childhood Development
+        - name: Childhood
           tag: Childhood
+        - name: Death
+          tag: Death
     design:
       # Choose how many columns the section has. Valid values: '1' or '2'.
       columns: '1'
