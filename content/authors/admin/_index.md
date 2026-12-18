@@ -21,7 +21,7 @@ role: Assistant Professor of Computational Social Science
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: Chinese University of Hong Kong (Shenzhen)
+  - name: Chinese University of Hong Kong, Shenzhen
     url: https://www.cuhk.edu.cn/en
 
 # Short bio (displayed in user profile at end of posts)
