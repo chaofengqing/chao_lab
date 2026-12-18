@@ -25,6 +25,8 @@ sections:
           tag: Birth
         - name: Death-related
           tag: Death
+        - name: Childhood Development
+          tag: Childhood
     design:
       # Choose how many columns the section has. Valid values: '1' or '2'.
       columns: '1'
