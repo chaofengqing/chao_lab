@@ -1,6 +1,14 @@
 # IDEs
 .idea/
 
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.Rproj.user/
+*.Rproj.user/
+
 # Hugo
 resources/
 public/
