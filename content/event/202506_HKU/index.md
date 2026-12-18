@@ -4,7 +4,7 @@ title: Estimating and Projecting Disparities in Demographic Outcomes Using Bayes
 event: Computational Social Science Laboratory Seminar
 event_url: https://web.socsc.hku.hk/event/cssl-rhps-epdo/
 
-location: The Univeristy of Hong Kong
+location: The University of Hong Kong
 address:
   street: Social Sciences Chamber 11/F, The Jockey Club Tower Centennial Campus
   city: Hong Kong
