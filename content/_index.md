@@ -24,16 +24,16 @@ sections:
         On this website, you can get to know my research and my lab.
         
         <style>
-          #section-people .alert {
+          #section-hero .alert {
             display: inline-block;
             color: #dbe9f7;
             background-color: rgba(25, 118, 210, 0.18);
             border: 1px solid #1976d2;
             border-left: 4px solid #ffc857;
           }
-          #section-people .alert > div:first-child::before { color: #ffc857; }
-          #section-people .alert a { color: #ffc857; border-bottom: none; }
-          #section-people .alert a:hover { border-bottom: 1px solid #ffc857; }
+          #section-hero .alert > div:first-child::before { color: #ffc857; }
+          #section-hero .alert a { color: #ffc857; border-bottom: none; }
+          #section-hero .alert a:hover { border-bottom: 1px solid #ffc857; }
         </style>
 
         {{% callout note %}}
