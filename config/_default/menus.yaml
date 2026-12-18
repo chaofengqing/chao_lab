@@ -40,16 +40,8 @@ main:
     url: 'publication'
     parent: 'pub_parent'
     weight: 3
-  # - name: Lab
-  #   url: /people
-  #   weight: 21
-  # - name: Lab
-  #   url: 'publication'
-  #   weight: 30
-  #   identifier: 'lab_parent'
   - name: People
     url: 'people'
-    # parent: 'lab_parent'
     weight: 30
   # - name: Resources
   #   url: 'resources'
