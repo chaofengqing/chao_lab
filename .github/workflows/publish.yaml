@@ -29,8 +29,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # Fetch history for Hugo's .GitInfo and .Lastmod
-          fetch-depth: 0
+          # .GitInfo is disabled (enableGitInfo: false), so a shallow clone is enough
+          fetch-depth: 1
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
