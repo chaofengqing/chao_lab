@@ -59,4 +59,5 @@ user_groups:
   - PhD Students
 ---
 
+Weichu Zhao is a PhD student student in the Computational Social Science program at CUHK-Shenzhen, under the supervision of Dr. Fengqing Chao.
 

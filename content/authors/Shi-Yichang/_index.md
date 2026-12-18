@@ -40,10 +40,10 @@ education:
       year: 2025
     - course: MSc in Applied Geographic Information Systems
       institution: National University of Singapore
-      year: 
+      year: 2023
     - course: BEng in Urban and Rural Planning
       institution: Sun Yat-sen University
-      year: 
+      year: 2022
 
 social:
   - icon: globe
@@ -59,4 +59,5 @@ user_groups:
   - PhD Students
 ---
 
+Yichang Shi is a PhD student student in the Computational Social Science program at CUHK-Shenzhen, under the supervision of Dr. Fengqing Chao.
 
