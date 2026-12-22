@@ -141,3 +141,27 @@
   });
 })();
 </script>
+
+      <!-- Navbar dropdowns: remove the theme's 300 ms hover-out delay.
+     wowchemy-navigation.js re-adds .show on mouseleave and removes it only
+     after a 300 ms timeout, so the menu lingers after the pointer leaves.
+     This listener is registered on <body> after the theme's handler, so it
+     runs right after it and hides the menu immediately. -->
+<script>
+(function () {
+  function close(dd) {
+    dd.classList.remove('show');
+    var menu = dd.querySelector('.dropdown-menu');
+    if (menu) menu.classList.remove('show');
+  }
+
+  document.body.addEventListener('mouseout', function (e) {
+    if (!e.target || !e.target.closest) return;
+    var dd = e.target.closest('.dropdown');
+    if (!dd) return;
+    // Ignore moves that stay inside the dropdown (e.g. link → submenu item).
+    if (e.relatedTarget && dd.contains(e.relatedTarget)) return;
+    close(dd);
+  });
+})();
+</script>
