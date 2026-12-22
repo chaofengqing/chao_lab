@@ -348,3 +348,16 @@
     color: #ffffff !important;
   }
 </style>
+
+{{ with resources.Get "media/icon.png" }}
+<!-- Navbar: lab icon to the left of the site title "Fengqing Chao" -->
+<style>
+  #navbar-main .navbar-brand {
+    background-image: url("{{ .RelPermalink }}");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 32px 32px;
+    padding-left: 40px;
+  }
+</style>
+{{ end }}
