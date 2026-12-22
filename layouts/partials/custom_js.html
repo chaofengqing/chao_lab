@@ -142,11 +142,12 @@
 })();
 </script>
 
-      <!-- Navbar dropdowns: remove the theme's 300 ms hover-out delay.
+<!-- Navbar dropdowns: remove the theme's 300 ms hover-out delay.
      wowchemy-navigation.js re-adds .show on mouseleave and removes it only
      after a 300 ms timeout, so the menu lingers after the pointer leaves.
      This listener is registered on <body> after the theme's handler, so it
      runs right after it and hides the menu immediately. -->
+
 <script>
 (function () {
   function close(dd) {
@@ -163,5 +164,149 @@
     if (e.relatedTarget && dd.contains(e.relatedTarget)) return;
     close(dd);
   });
+})();
+</script>
+
+<!-- People page: left-hand filter with a checkbox for All + each group.
+     Restructures the .people-widget row into [filter col | people col] and
+     shows/hides each group heading together with its person cards. -->
+<style>
+  #section-people .people-filter {
+    position: sticky;
+    top: 90px;
+    text-align: left;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    background: rgba(128, 128, 128, 0.08);
+  }
+  #section-people .people-filter-title {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  #section-people .people-filter-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.35rem 0;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  #section-people .people-filter-item input {
+    margin: 0;
+    accent-color: #bbdefb;
+  }
+</style>
+
+<script>
+(function () {
+  function initPeopleFilter() {
+    var widget = document.querySelector('.people-widget');
+    if (!widget || widget.querySelector('.people-filter-col')) return;
+
+    var children = Array.prototype.slice.call(widget.children);
+    var groups = [];
+    var current = null;
+    var toMove = [];
+
+    children.forEach(function (el) {
+      if (el.classList.contains('people-person')) {
+        if (current) current.items.push(el);
+        toMove.push(el);
+        return;
+      }
+      var h2 = el.querySelector('h2.mb-4');
+      if (h2 && !el.querySelector('.people-person')) {
+        current = { name: h2.textContent.trim(), heading: el, items: [] };
+        groups.push(current);
+        toMove.push(el);
+      }
+    });
+
+    if (!groups.length) return;
+
+    // Move group headings + person cards into a right-hand column.
+    var listWrap = document.createElement('div');
+    listWrap.className = 'col-12 col-lg-9';
+    var listRow = document.createElement('div');
+    listRow.className = 'row people-list';
+    listWrap.appendChild(listRow);
+    toMove.forEach(function (n) { listRow.appendChild(n); });
+
+    // Build the filter panel.
+    var filterCol = document.createElement('div');
+    filterCol.className = 'col-12 col-lg-3 people-filter-col';
+
+    var panel = document.createElement('div');
+    panel.className = 'people-filter';
+
+    var title = document.createElement('div');
+    title.className = 'people-filter-title';
+    title.textContent = 'Filter';
+    panel.appendChild(title);
+
+    var allLabel = document.createElement('label');
+    allLabel.className = 'people-filter-item';
+    var allBox = document.createElement('input');
+    allBox.type = 'checkbox';
+    allBox.checked = true;
+    allBox.value = '__all__';
+    allLabel.appendChild(allBox);
+    allLabel.appendChild(document.createTextNode(' All'));
+    panel.appendChild(allLabel);
+
+    var boxes = [];
+    groups.forEach(function (g) {
+      var label = document.createElement('label');
+      label.className = 'people-filter-item';
+      var box = document.createElement('input');
+      box.type = 'checkbox';
+      box.value = g.name;
+      label.appendChild(box);
+      label.appendChild(document.createTextNode(' ' + g.name));
+      panel.appendChild(label);
+      boxes.push(box);
+    });
+
+    filterCol.appendChild(panel);
+    widget.appendChild(filterCol);
+    widget.appendChild(listWrap);
+
+    function apply() {
+      var selected = boxes.filter(function (b) { return b.checked; })
+                          .map(function (b) { return b.value; });
+      var showAll = selected.length === 0; // "All" = no specific group ticked
+      groups.forEach(function (g) {
+        var show = showAll || selected.indexOf(g.name) !== -1;
+        g.heading.style.display = show ? '' : 'none';
+        g.items.forEach(function (it) { it.style.display = show ? '' : 'none'; });
+      });
+      allBox.checked = showAll;
+    }
+
+    allBox.addEventListener('change', function () {
+      if (allBox.checked) {
+        boxes.forEach(function (b) { b.checked = false; });
+        apply();
+      } else {
+        allBox.checked = true; // never allow an empty view
+      }
+    });
+
+    boxes.forEach(function (box) {
+      box.addEventListener('change', function () {
+        allBox.checked = boxes.every(function (b) { return !b.checked; });
+        apply();
+      });
+    });
+
+    apply();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initPeopleFilter);
+  } else {
+    initPeopleFilter();
+  }
 })();
 </script>
