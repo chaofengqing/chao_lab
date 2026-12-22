@@ -196,6 +196,12 @@
     margin: 0;
     accent-color: #bbdefb;
   }
+  #section-people .people-list {
+    justify-content: center;
+  }
+  #section-people .people-list .col-sm-auto {
+    width: 33.3333%;
+  }
 </style>
 
 <script>
@@ -227,7 +233,7 @@
 
     // Move group headings + person cards into a right-hand column.
     var listWrap = document.createElement('div');
-    listWrap.className = 'col-12 col-lg-9';
+    listWrap.className = 'col-12 col-lg-6';
     var listRow = document.createElement('div');
     listRow.className = 'row people-list justify-content-center';
     listWrap.appendChild(listRow);
@@ -271,6 +277,13 @@
     filterCol.appendChild(panel);
     widget.appendChild(filterCol);
     widget.appendChild(listWrap);
+
+    // Empty mirror column so the people column is centred on the page centre
+    // (same centre line as the "Meet the Team" title).
+    var spacer = document.createElement('div');
+    spacer.className = 'col-lg-3 d-none d-lg-block';
+    spacer.setAttribute('aria-hidden', 'true');
+    widget.appendChild(spacer);
 
     function apply() {
       var selected = boxes.filter(function (b) { return b.checked; })
