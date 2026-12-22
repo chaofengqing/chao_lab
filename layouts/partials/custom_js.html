@@ -323,3 +323,28 @@
   }
 })();
 </script>
+
+<!-- Navbar: highlight the hovered/focused menu item (top level and dropdown items).
+     Light-blue tint of the site's link colour (#bbdefb) at 18% opacity; white
+     text stays readable on the dark menu background. -->
+<style>
+  #navbar-main .navbar-nav > .nav-item > .nav-link {
+    border-radius: 4px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  #navbar-main .navbar-nav > .nav-item > .nav-link:hover,
+  #navbar-main .navbar-nav > .nav-item > .nav-link:focus,
+  #navbar-main .navbar-nav > .nav-item > .nav-link[aria-expanded="true"] {
+    background-color: rgba(187, 222, 251, 0.18);
+    color: #ffffff !important;
+  }
+  #navbar-main .dropdown-menu .dropdown-item {
+    border-radius: 4px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  #navbar-main .dropdown-menu .dropdown-item:hover,
+  #navbar-main .dropdown-menu .dropdown-item:focus {
+    background-color: rgba(187, 222, 251, 0.18) !important;
+    color: #ffffff !important;
+  }
+</style>
