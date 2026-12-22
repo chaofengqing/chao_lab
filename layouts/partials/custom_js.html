@@ -81,3 +81,63 @@
   }
 })();
 </script>
+
+       <!-- Back-to-top button: appears after scrolling down; blue circle, yellow on hover -->
+<style>
+  #back-to-top {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 1030;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid #1976d2;
+    background-color: #1976d2;
+    color: #ffffff;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+  #back-to-top.show { display: flex; }
+  #back-to-top:hover,
+  #back-to-top:focus {
+    background-color: #ffc857;
+    border-color: #ffc857;
+    color: #1a1a1a;
+    outline: none;
+  }
+  #back-to-top:focus-visible { box-shadow: 0 0 0 3px rgba(255, 200, 87, 0.6); }
+  @media (prefers-reduced-motion: reduce) { #back-to-top { transition: none; } }
+</style>
+
+<button id="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<script>
+(function () {
+  var btn = document.getElementById('back-to-top');
+  if (!btn) return;
+  var threshold = 400; // px scrolled before the button appears
+
+  function toggle() {
+    if (window.pageYOffset > threshold) btn.classList.add('show');
+    else btn.classList.remove('show');
+  }
+
+  window.addEventListener('scroll', toggle, { passive: true });
+  toggle();
+
+  btn.addEventListener('click', function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    var h = document.querySelector('h1');
+    if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+  });
+})();
+</script>
