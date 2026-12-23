@@ -42,3 +42,29 @@
     {{ end }}
   {{ end }}
 </nav>
+
+{{/* ---- Page icons in the left-hand docs navigation ----
+     Same glyphs as https://chao-lab.gitbook.io/docs. The list markup comes from the
+     theme's `book-menu` template, so each icon is attached to its link with CSS, keyed
+     by the page URL and the `icon` value in the page front matter. */}}
+<style>
+{{- range where site.Pages "Section" "docs" }}
+  {{- $page := . }}
+  {{- with index site.Data.docs_icons (.Params.icon | default "") }}
+    {{- $svg := printf "<svg xmlns='http://www.w3.org/2000/svg' viewBox='%s'><path d='%s'/></svg>" .viewBox .path }}
+    {{- $svg = $svg | replaceRE "<" "%3C" | replaceRE ">" "%3E" }}
+    {{- $datauri := printf "data:image/svg+xml;charset=utf-8,%s" $svg }}
+  .docs-links a[href="{{ $page.Permalink | safeCSS }}"]::before {
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    margin-right: 0.45rem;
+    vertical-align: -0.125em;
+    background-color: currentColor;
+    -webkit-mask: url("{{ $datauri | safeCSS }}") center / contain no-repeat;
+    mask: url("{{ $datauri | safeCSS }}") center / contain no-repeat;
+  }
+  {{- end }}
+{{- end }}
+</style>

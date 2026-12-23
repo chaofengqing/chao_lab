@@ -47,7 +47,7 @@
 
       <div class="docs-article-container">
         {{/* Fallback to filename as title (useful for default Obsidian note structure) */}}
-        <h1>{{ cond (ne .File nil) (.Title | default (title .File.ContentBaseName)) .Title }}</h1>
+                <h1>{{ with .Params.icon }}{{ with index site.Data.docs_icons . }}{{ partial "docs_icon" (dict "viewBox" .viewBox "path" .path "class" "docs-title-icon") }} {{ end }}{{ end }}{{ cond (ne .File nil) (.Title | default (title .File.ContentBaseName)) .Title }}</h1>
 
         {{/* Subtitle (front matter `subtitle:`), same style as the theme's page header. */}}
         {{ with .Params.subtitle }}

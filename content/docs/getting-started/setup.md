@@ -1,5 +1,6 @@
 ---
 title: Setup
+icon: rocket-launch
 date: 2026-12-22
 type: book
 weight: 1

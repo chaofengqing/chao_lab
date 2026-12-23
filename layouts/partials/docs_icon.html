@@ -1,0 +1,3 @@
+{{- /* Inline monochrome SVG icon (inherits the surrounding text colour).
+       Context: dict with "viewBox", "path" and "class". */ -}}
+<svg class="{{ .class }}" viewBox="{{ .viewBox }}" aria-hidden="true" focusable="false"><path d="{{ .path }}" fill="currentColor"></path></svg>

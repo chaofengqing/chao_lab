@@ -1,6 +1,7 @@
 ---
 title: What to expect
 subtitle: Enjoy it while it lasts
+icon: face-grin-stars
 date: 2026-12-22
 type: book
 weight: 2
