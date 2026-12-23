@@ -40,5 +40,3 @@ Slides are preferably made in LaTeX.
 ## HK research seminar
 
 Attending research talks in universities and institutes based in Hong Kong is encouraged.
-
-{{< backlab >}}

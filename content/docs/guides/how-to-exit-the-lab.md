@@ -15,5 +15,3 @@ When it's time to say goodbye, the natural way to exit the lab:
 {{< hint info >}}
 If the AI policy (see [AI policy](lab-guidelines/#ai-policy)) is violated, one may be moved out of the lab immediately.
 {{< /hint >}}
-
-{{< backlab >}}

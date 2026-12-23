@@ -15,5 +15,3 @@ Practical guides for day-to-day life in the lab.
   {{< card url="no-gift-policy" title="No gift policy" subtitle="Dr. Chao does not accept gifts." icon="gift" >}}
   {{< card url="how-to-exit-the-lab" title="How to exit the lab" subtitle="When it's time to say goodbye." icon="door-open" >}}
 {{< /cards >}}
-
-{{< backlab >}}

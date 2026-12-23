@@ -25,9 +25,7 @@ The lab is a professional working environment:
 ## AI policy
 
 {{< hint danger >}}
-**The use of AI to produce original research is strictly prohibited.** Such behaviour, once confirmed, will result in immediate termination of lab work and exit from the lab.
+**Using AI to produce original research is strictly prohibited.** Such behaviour, once confirmed, will result in immediate termination of lab work and exit from the lab.
 {{< /hint >}}
 
 Declare AI usage on all tasks. Unless pre-approved by Dr. Chao, no task should be assisted by AI. If you are unsure, always check with Dr. Chao.
-
-{{< backlab >}}

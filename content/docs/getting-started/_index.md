@@ -12,5 +12,3 @@ New to the lab? These pages walk you through everything you need to get on board
 {{< cards >}}
   {{< card url="setup" title="Setup" subtitle="Agreement, email group, OneDrive, HPC account, personal webpage." icon="rocket" >}}
 {{< /cards >}}
-
-{{< backlab >}}

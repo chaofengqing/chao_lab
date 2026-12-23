@@ -12,5 +12,3 @@ Dr. Chao does not accept any gift, regardless of its value, from any lab mate.
 The YouTube video below (a clip from *Brooklyn Nine-Nine*) describes exactly how Dr. Chao will respond if one forces a gift upon her.
 
 {{< youtube hAvVQVCF2os >}}
-
-{{< backlab >}}
