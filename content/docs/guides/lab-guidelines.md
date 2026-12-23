@@ -1,5 +1,8 @@
 ---
 title: Lab Guidelines
+subtitle: Regulations of the lab
+authors:
+- admin
 icon: compass
 date: 2026-12-22
 type: book
