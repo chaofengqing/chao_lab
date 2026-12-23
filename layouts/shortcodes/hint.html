@@ -1,4 +1,4 @@
-{{- $type := .Get 0 | default "info" -}}
+{{- $type := .Get "type" | default (.Get 0) | default "info" -}}
 {{- $icons := dict "info" "circle-info" "success" "circle-check" "warning" "triangle-exclamation" "danger" "circle-exclamation" -}}
 {{- $icon := .Get "icon" | default (index $icons $type | default "circle-info") -}}
 <div class="gb-hint gb-hint-{{ $type }}">

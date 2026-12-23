@@ -5,7 +5,7 @@ type: book
 weight: 3
 ---
 
-{{< hint success icon="leaf" >}}
+{{< hint type="success" icon="leaf" >}}
 Dr. Chao does not accept any gift, regardless of its value, from any lab mate.
 {{< /hint >}}
 
