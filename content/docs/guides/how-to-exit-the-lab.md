@@ -24,5 +24,5 @@ Relax, no hard feelings, and move on.
 
 ## Unnatural way to exit the lab
 {{< hint info >}}
-If the AI policy (see [AI policy]({{< relref "guides/lab-guidelines" >}}#ai-policy)) is violated, one may be moved out of the lab immediately.
+If the AI policy (see [AI policy](../lab-guidelines/#ai-policy)) is violated, one may be moved out of the lab immediately.
 {{< /hint >}}
