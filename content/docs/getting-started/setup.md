@@ -28,5 +28,3 @@ Compulsory for PhD students. Optional for Master students unless with a strong c
 Optional but highly recommended.
 {{< /step >}}
 {{< /stepper >}}
-
-{{< backlab >}}
