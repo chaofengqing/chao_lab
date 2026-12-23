@@ -3,12 +3,18 @@
 {{- $subtitle := .Get "subtitle" | default "" -}}
 {{- $icon := .Get "icon" | default "" -}}
 {{- $image := .Get "image" | default "" -}}
+
+{{- /* Use the target page's own `icon` front matter, so a card always shows the same
+       icon as the page title it links to. The `icon=` attribute remains as a fallback. */ -}}
+{{- with .Page.GetPage $url -}}
+  {{- with .Params.icon -}}{{- $icon = . -}}{{- end -}}
+{{- end -}}
 <a class="gb-card" href="{{ $url }}">
   {{- with $image }}
   <div class="gb-card-cover"><img src="{{ . }}" alt="" loading="lazy"></div>
   {{- end }}
   <div class="gb-card-body">
-    <div class="gb-card-title">{{ with $icon }}<i class="fas fa-{{ . }} gb-card-icon" aria-hidden="true"></i>{{ end }}{{ $title }}</div>
+    <div class="gb-card-title">{{ with $icon }}{{ with index site.Data.docs_icons . }}{{ partial "docs_icon" (dict "viewBox" .viewBox "path" .path "class" "gb-card-icon") }}{{ else }}<i class="fas fa-{{ $icon }} gb-card-icon" aria-hidden="true"></i>{{ end }}{{ end }}{{ $title }}</div>
     {{- with $subtitle }}
     <div class="gb-card-subtitle">{{ . }}</div>
     {{- end }}
