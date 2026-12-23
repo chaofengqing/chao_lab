@@ -7,6 +7,8 @@ weight: 1
 
 New to the lab? These pages walk you through everything you need to get on board.
 
+## Steps
+
 {{< stepper >}}
 {{< step title="Sign a service agreement" >}}
 Sign a service agreement (not a labor contract) with Dr. Chao, so that working hours can be compensated.
