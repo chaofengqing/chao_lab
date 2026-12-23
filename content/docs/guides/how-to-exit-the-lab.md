@@ -1,6 +1,10 @@
 ---
 title: How to exit the lab
 subtitle: When it's time to say goodbye
+authors:
+- admin
+tags:
+- lab
 icon: arrow-right-from-bracket
 date: 2026-12-22
 type: book

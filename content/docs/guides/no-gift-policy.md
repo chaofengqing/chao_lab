@@ -1,6 +1,10 @@
 ---
 title: No gift policy
 subtitle: Definitely deserve a separate section
+authors:
+- admin
+tags:
+- lab
 icon: gift
 date: 2026-12-22
 type: book

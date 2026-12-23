@@ -1,6 +1,10 @@
 ---
 title: What to expect
 subtitle: Enjoy it while it lasts
+authors:
+- admin
+tags:
+- lab
 icon: face-grin-stars
 date: 2026-12-22
 type: book

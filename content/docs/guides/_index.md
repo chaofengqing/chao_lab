@@ -1,6 +1,10 @@
 ---
 title: Guides
 linkTitle: Guides
+authors:
+- admin
+tags:
+- lab
 date: 2026-12-22
 type: book
 weight: 2

@@ -1,6 +1,10 @@
 ---
 title: Welcome
 linkTitle: Welcome
+authors:
+- admin
+tags:
+- lab
 icon: hands-clapping
 date: 2026-12-22
 type: book
