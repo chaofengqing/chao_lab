@@ -1,0 +1,16 @@
+{{- $url := .Get "url" | default "#" -}}
+{{- $title := .Get "title" | default "" -}}
+{{- $subtitle := .Get "subtitle" | default "" -}}
+{{- $icon := .Get "icon" | default "" -}}
+{{- $image := .Get "image" | default "" -}}
+<a class="gb-card" href="{{ $url }}">
+  {{- with $image }}
+  <div class="gb-card-cover"><img src="{{ . }}" alt="" loading="lazy"></div>
+  {{- end }}
+  <div class="gb-card-body">
+    <div class="gb-card-title">{{ with $icon }}<i class="fas fa-{{ . }} gb-card-icon" aria-hidden="true"></i>{{ end }}{{ $title }}</div>
+    {{- with $subtitle }}
+    <div class="gb-card-subtitle">{{ . }}</div>
+    {{- end }}
+  </div>
+</a>

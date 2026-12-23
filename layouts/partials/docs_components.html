@@ -1,0 +1,97 @@
+{{/* GitBook-style docs components: styles and tab behaviour.
+     Used by the shortcodes in layouts/shortcodes: hint, stepper, step, tabs, tab, cards, card, backlab. */}}
+<style>
+  /* Hint boxes */
+  .gb-hint { display: flex; gap: .7rem; margin: 1rem 0; padding: .85rem 1rem; border: 1px solid rgba(128,128,128,.35); border-left-width: 4px; border-radius: 8px; }
+  .gb-hint > .gb-hint-icon { flex: 0 0 auto; margin-top: .15rem; }
+  .gb-hint-body > :last-child { margin-bottom: 0; }
+  .gb-hint-body ul { padding-left: 1.2rem; }
+  .gb-hint-info { border-color: rgba(187,222,251,.5); background: rgba(187,222,251,.08); }
+  .gb-hint-info .gb-hint-icon { color: #bbdefb; }
+  .gb-hint-success { border-color: rgba(127,209,163,.5); background: rgba(127,209,163,.08); }
+  .gb-hint-success .gb-hint-icon { color: #7fd1a3; }
+  .gb-hint-warning { border-color: rgba(255,200,87,.55); background: rgba(255,200,87,.10); }
+  .gb-hint-warning .gb-hint-icon { color: #ffc857; }
+  .gb-hint-danger { border-color: rgba(255,123,123,.55); background: rgba(255,123,123,.10); }
+  .gb-hint-danger .gb-hint-icon { color: #ff7b7b; }
+
+  /* Stepper */
+  .gb-stepper { counter-reset: gbstep; margin: 1rem 0; }
+  .gb-step { position: relative; counter-increment: gbstep; padding-left: 2.75rem; padding-bottom: 1.25rem; }
+  .gb-step::before { content: counter(gbstep); position: absolute; left: 0; top: 0; width: 1.75rem; height: 1.75rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .85rem; font-weight: 700; color: #bbdefb; background: rgba(187,222,251,.14); border: 1px solid rgba(187,222,251,.55); }
+  .gb-step::after { content: ""; position: absolute; left: calc(.875rem - .5px); top: 1.95rem; bottom: .25rem; width: 1px; background: rgba(187,222,251,.3); }
+  .gb-step:last-child { padding-bottom: 0; }
+  .gb-step:last-child::after { display: none; }
+  .gb-step-title { font-size: 1rem !important; font-weight: 700; margin: .1rem 0 .35rem; }
+  .gb-step-body > :last-child { margin-bottom: 0; }
+
+  /* Tabs */
+  .gb-tabs { margin: 1rem 0; border: 1px solid rgba(128,128,128,.3); border-radius: 8px; overflow: hidden; }
+  .gb-tabs-nav { display: flex; flex-wrap: wrap; gap: .15rem; padding: .35rem .35rem 0; border-bottom: 1px solid rgba(128,128,128,.3); }
+  .gb-tab-btn { background: transparent; border: 0; border-bottom: 2px solid transparent; padding: .45rem .8rem; font-size: .9rem; color: inherit; opacity: .72; cursor: pointer; }
+  .gb-tab-btn:hover { opacity: 1; }
+  .gb-tab-btn.active { opacity: 1; font-weight: 600; border-bottom-color: #bbdefb; }
+  .gb-tab-btn i { margin-right: .35rem; }
+  .gb-tab { display: none; }
+  .gb-tab.gb-active { display: block; }
+  .gb-tab-pane { padding: .9rem 1rem; }
+  .gb-tab-pane > :last-child { margin-bottom: 0; }
+
+  /* Cards */
+  .gb-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1rem 0; }
+  .gb-card { display: flex; flex-direction: column; border: 1px solid rgba(128,128,128,.35); border-radius: 10px; overflow: hidden; text-decoration: none !important; color: inherit !important; transition: transform .15s ease, border-color .15s ease; }
+  .gb-card:hover { transform: translateY(-2px); border-color: #bbdefb; }
+  .gb-card-cover img { width: 100%; height: 140px; object-fit: cover; display: block; }
+  .gb-card-body { padding: .85rem 1rem; }
+  .gb-card-title { font-weight: 700; }
+  .gb-card-icon { color: #bbdefb; margin-right: .35rem; }
+  .gb-card-subtitle { font-size: .85rem; opacity: .75; margin-top: .25rem; }
+
+  /* Back-to-lab button */
+  .gb-backlab { margin-top: 1.5rem; }
+</style>
+
+<script>
+(function () {
+  function initTabs() {
+    var boxes = document.querySelectorAll('.gb-tabs');
+    for (var i = 0; i < boxes.length; i++) {
+      var box = boxes[i];
+      var tabs = box.querySelectorAll(':scope > .gb-tab');
+      if (!tabs.length) continue;
+      var nav = document.createElement('div');
+      nav.className = 'gb-tabs-nav';
+      for (var j = 0; j < tabs.length; j++) {
+        (function (tab, idx) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'gb-tab-btn';
+          var icon = tab.getAttribute('data-icon');
+          if (icon) {
+            var ic = document.createElement('i');
+            ic.className = 'fas fa-' + icon;
+            ic.setAttribute('aria-hidden', 'true');
+            btn.appendChild(ic);
+          }
+          btn.appendChild(document.createTextNode(tab.getAttribute('data-title') || ('Tab ' + (idx + 1))));
+          btn.addEventListener('click', function () {
+            for (var k = 0; k < tabs.length; k++) tabs[k].classList.remove('gb-active');
+            var btns = nav.querySelectorAll('.gb-tab-btn');
+            for (var k2 = 0; k2 < btns.length; k2++) btns[k2].classList.remove('active');
+            tab.classList.add('gb-active');
+            btn.classList.add('active');
+          });
+          nav.appendChild(btn);
+        })(tabs[j], j);
+      }
+      box.insertBefore(nav, tabs[0]);
+      for (var t = 0; t < tabs.length; t++) tabs[t].classList.remove('gb-active');
+      tabs[0].classList.add('gb-active');
+      var first = nav.querySelector('.gb-tab-btn');
+      if (first) first.classList.add('active');
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initTabs);
+  else initTabs();
+})();
+</script>

@@ -51,7 +51,7 @@ main:
   #   url: 'collaborators'
   #   weight: 36
   - name: Docs
-    url: https://chao-lab.gitbook.io/docs
+    url: 'docs' #https://chao-lab.gitbook.io/docs
     weight: 36
   - name: Outreach
     url: '#'

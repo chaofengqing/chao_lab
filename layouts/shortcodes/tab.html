@@ -1,0 +1,5 @@
+{{- $title := .Get "title" | default "" -}}
+{{- $icon := .Get "icon" | default "" -}}
+<div class="gb-tab" data-title="{{ $title }}" data-icon="{{ $icon }}">
+  <div class="gb-tab-pane">{{ .Inner | markdownify }}</div>
+</div>

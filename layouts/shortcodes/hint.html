@@ -1,0 +1,7 @@
+{{- $type := .Get 0 | default "info" -}}
+{{- $icons := dict "info" "circle-info" "success" "circle-check" "warning" "triangle-exclamation" "danger" "circle-exclamation" -}}
+{{- $icon := .Get "icon" | default (index $icons $type | default "circle-info") -}}
+<div class="gb-hint gb-hint-{{ $type }}">
+  <span class="gb-hint-icon"><i class="fas fa-{{ $icon }}" aria-hidden="true"></i></span>
+  <div class="gb-hint-body">{{ .Inner | markdownify | emojify }}</div>
+</div>
