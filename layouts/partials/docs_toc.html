@@ -1,0 +1,77 @@
+{{/* Docs pages: "On this page" heading icon, and stepper step titles in the TOC.
+     Hugo builds .TableOfContents from Markdown headings only, so the <h3> titles
+     produced by the step shortcode are added to the TOC here. */}}
+<style>
+  .docs-toc-title::before {
+    content: "\f03a";              /* fa-list */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    margin-right: 0.4rem;
+    font-size: 0.85em;
+  }
+  #TableOfContents ul ul li { margin-bottom: 4px; }
+  #TableOfContents ul ul li a { font-size: 14px; line-height: 1.5; }
+</style>
+
+<script>
+(function () {
+  function initTocSteps() {
+    var toc = document.getElementById('TableOfContents');
+    if (!toc) return;
+    var steppers = document.querySelectorAll('.gb-stepper');
+    if (!steppers.length) return;
+
+    // Article headings that are in the TOC (exclude the step titles themselves).
+    var all = document.querySelectorAll('.article-style h1, .article-style h2, .article-style h3, .article-style h4, .article-style h5, .article-style h6');
+    var headings = [];
+    for (var i = 0; i < all.length; i++) {
+      if (!all[i].closest('.gb-stepper')) headings.push(all[i]);
+    }
+
+    var counter = 0;
+    Array.prototype.forEach.call(steppers, function (stepper) {
+      // Nearest heading before this stepper (e.g. "Steps").
+      var parent = null;
+      for (var h = 0; h < headings.length; h++) {
+        if (headings[h].compareDocumentPosition(stepper) & Node.DOCUMENT_POSITION_FOLLOWING) {
+          parent = headings[h];
+        }
+      }
+      if (!parent || !parent.id) return;
+
+      // Find that heading's entry in the TOC.
+      var link = null;
+      var links = toc.querySelectorAll('a');
+      for (var k = 0; k < links.length; k++) {
+        if (links[k].getAttribute('href') === '#' + parent.id) { link = links[k]; break; }
+      }
+      if (!link) return;
+
+      var li = link.parentNode;
+      var sub = null;
+      for (var c = 0; c < li.children.length; c++) {
+        if (li.children[c].tagName === 'UL') sub = li.children[c];
+      }
+      if (!sub) {
+        sub = document.createElement('ul');
+        li.appendChild(sub);
+      }
+
+      var titles = stepper.querySelectorAll('.gb-step-title');
+      Array.prototype.forEach.call(titles, function (title) {
+        counter++;
+        if (!title.id) title.id = 'step-' + counter;
+        var item = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = '#' + title.id;
+        a.textContent = title.textContent.trim();
+        item.appendChild(a);
+        sub.appendChild(item);
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initTocSteps);
+  else initTocSteps();
+})();
+</script>
