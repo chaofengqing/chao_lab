@@ -1,11 +1,12 @@
 ---
 title: What to expect
+subtitle: Enjoy it while it lasts
 date: 2026-12-22
 type: book
 weight: 2
 ---
 
-Enjoy it while it lasts.
+Lab activities!
 
 ## Lab meeting
 
