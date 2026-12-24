@@ -5,6 +5,7 @@ icon: code-branch
 summary: Protocols for preparing a GitHub repository for a lab project.
 authors:
 - Qiang-Qiqi
+- admin
 tags:
 - lab
 date: '2025-11-28'
@@ -59,7 +60,6 @@ total<-sum(x[,1])
 if( debug )
 ```
 
----
 
 ### Remove nonessential code
 
@@ -84,7 +84,6 @@ b <- 3
 c <- a*b
 ```
 
----
 
 ### Use structured comments
 
@@ -173,10 +172,10 @@ The database includes **[description of data]** compiled from **[sources]**.
 - Describe the key scripts.
 ```
 
----
 
 ## Contributors of this page
 
-- Qiqi Qiang, last updated on 28 November 2025.
+- Qiqi Qiang, last updated on 28 Nov 2025
+- Fengqing Chao, last updated on 24 Dec 2026
 
 <div align="right">Chao Lab Documentation</div>
