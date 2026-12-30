@@ -21,7 +21,7 @@ main:
     parent: 'about_parent'
     weight: 3
   - name: CV
-    url: 'files/cv_CHAOFENGQING.pdf'
+    url: 'cv/'
     parent: 'about_parent'
     weight: 4
   - name: Research
