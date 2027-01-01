@@ -8,7 +8,7 @@ sections:
     id: experience
     content:
       title: Experience
-      subtitle: Only the current/final position is shown for each experience. Full experience is in my [ CV](cv/).
+      subtitle: Only the current/final position is shown for each experience. Full experience is in my [ CV](/chao_lab/cv/).
       text: ''
       # Date format for experience
       #   Refer to https://docs.hugoblox.com/customization/#date-format
