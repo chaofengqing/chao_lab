@@ -49,7 +49,10 @@ social:
   - icon: github
     icon_pack: fab
     link: https://github.com/WeichuZ
-
+  - icon: cv
+    icon_pack: ai
+    link: authors/zhao-weichu/cv/
+    
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
 

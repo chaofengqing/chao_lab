@@ -65,8 +65,8 @@
       </a>
 
       <a class="btn btn-outline-primary btn-sm"
-         href="{{ $pdfURL }}"
-         download="cv_CHAOFENGQING.pdf">
+        href="{{ $pdfURL }}"
+        download="{{ path.Base $pdfPath }}">
         Download PDF
       </a>
     </div>
@@ -79,7 +79,7 @@
     <iframe
       class="cv-pdf"
       src="{{ $pdfURL }}#view=FitH"
-      title="Fengqing Chao's curriculum vitae — PDF viewer"
+      title="{{ .Title }} — PDF viewer"
       aria-describedby="cv-help"
       width="960"
       height="600">
