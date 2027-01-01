@@ -1,8 +1,9 @@
-/* Make the four Experience logos white in dark mode only.
-   Preserve their shapes, transparency, dimensions, and links. */
+/* White institute logos in dark mode only.
+   Preserve the original appearance in light mode. */
 body.dark #experience img[src$="/icon_cuhksz.svg"],
 body.dark #experience img[src$="/icon_who.svg"],
 body.dark #experience img[src$="/icon_kaust.svg"],
-body.dark #experience img[src$="/icon_nus.svg"] {
+body.dark #experience img[src$="/icon_nus.svg"],
+body.dark #accomplishments img[src$="/harvard.svg"] {
   filter: brightness(0) invert(1);
 }
