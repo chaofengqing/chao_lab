@@ -49,7 +49,7 @@ Follow the spacing rules in the [Google R Style Guide](https://google.github.io/
 GOOD:
 
 ```R
-total <- sum(x[1, ])
+total <- sum(x[, 1])
 if (debug)
 ```
 
