@@ -12,7 +12,7 @@ sections:
       image:
         filename: hero-lab.png
       cta:
-        label: '**Download CV**'
+        label: '**View CV**'
         url: cv/
       cta_alt:
         label: Get in touch
