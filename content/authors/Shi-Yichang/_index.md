@@ -49,6 +49,9 @@ social:
   - icon: globe
     icon_pack: fas
     link: https://helensyc.github.io/
+  - icon: cv
+    icon_pack: ai
+    link: authors/shi-yichang/cv/
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
