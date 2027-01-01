@@ -34,7 +34,7 @@ education:
   courses:
     - course: PhD in Computational Social Science
       institution: Chinese University of Hong Kong (Shenzhen)
-      year: starting 2025 fall
+      year: 2025–present
     - course: MSc in Computational Social Science
       institution: Chinese University of Hong Kong (Shenzhen)
       year: 2025
@@ -62,5 +62,5 @@ user_groups:
   - PhD Students
 ---
 
-Yichang Shi is a PhD student student in the Computational Social Science program at CUHK-Shenzhen, under the supervision of Dr. Fengqing Chao.
+Yichang Shi is a PhD student in the Computational Social Science program at CUHK-Shenzhen, under the supervision of Dr. Fengqing Chao.
 

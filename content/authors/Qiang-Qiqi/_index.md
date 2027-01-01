@@ -34,7 +34,7 @@ education:
   courses:
     - course: MSc in Computational Social Science
       institution: Chinese University of Hong Kong (Shenzhen)
-      year: 2026 (expected)
+      year: 2026
     - course: BSc in Big data Management and Application
       institution: Zhongnan University of Economics and Law
       year: 2024
