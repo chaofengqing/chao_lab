@@ -20,7 +20,7 @@ sections:
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
         - title: Assistant Professor
-          company: CUHK (Shenzhen)
+          company: CUHK-SZ
           company_url: https://hss.cuhk.edu.cn/en
           company_logo: icon_cuhksz
           location: Shenzhen, China
